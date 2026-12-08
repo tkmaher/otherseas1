@@ -198,7 +198,21 @@
         "link": "https://reduxrad.io/shows/loisirs",
         "tags": [ "Sound" ],
         "category": "Music",
-        "description": "loisirs distribués is a collaborative radio program that showcases ambient and avant-garde music. It's hosted by otherseas1 and <a href='https://faulkner.blue/' target='_blank'>blu</a>."
+        "description": "loisirs distribués was a collaborative radio program that showcased ambient and avant-garde music. It was hosted by otherseas1 and <a href='https://faulkner.blue/' target='_blank'>blu</a>."
+    },
+    {
+        "title": "Territoires",
+        "date": "202611",
+        "client": "Redux Radio",
+        "clientLink": "https://reduxrad.io",
+        "color": "",
+        "src": [
+            "https://d2w9rnfcy7mm78.cloudfront.net/52633640/original_5efc84a61f436d109bddbf233278acc5.png?1794353904?bc=0"
+        ],
+        "link": "https://reduxrad.io/shows/territoires",
+        "tags": [ "Sound" ],
+        "category": "Music",
+        "description": "Territoires is a biweekly leftfield/minimal radio program hosted by otherseas1."
     },
     {
         "title": "Folded Mirrors",
