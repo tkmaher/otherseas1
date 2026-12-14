@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useRouter, usePathname, useSearchParams } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 import { ItemType, colors } from "@/types";
 import { Table } from "@/components/table";
 import { motion } from "motion/react";
@@ -18,8 +18,7 @@ const ORDER = ["CV", "Education", "Music", "Writing", "Links", "Appendix"];
 export default function Main({ data }: { data: ItemType[] }) {
     const router = useRouter();
     const pathname = usePathname();
-    const searchParams = useSearchParams();
-    const itemName = searchParams.get("item");
+    const itemName = pathname.split('/').filter(Boolean).pop();
 
     const { categorized, images, itemsByName } = useMemo(() => {
         const categorized: Record<string, ItemType[]> = {};
@@ -58,7 +57,7 @@ export default function Main({ data }: { data: ItemType[] }) {
     const { currColor, setCurrColor } = useSelectionContext();
 
     const goToItem = (item: ItemType) => {
-        router.push(`${pathname}?item=${encodeURIComponent(item.title)}`, { scroll: false });
+        router.push(`${pathname}${encodeURIComponent(item.title)}`, { scroll: false });
     };
 
     const goHome = () => {
