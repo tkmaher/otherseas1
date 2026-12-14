@@ -26,6 +26,21 @@
         ],
         "link": "https://www.are.na/other-seas/passion-dcgzsiyqq2q",
         "tags": [ "Sculpture"],
+        "category": "Misc."
+    },
+    {
+        "title": "Stair Film",
+        "description": "<em>Stair Film</em> is a physical film designed to be experienced like a game.",
+        "date": "202612",
+        "color": "",
+        "src": [
+            "https://d2w9rnfcy7mm78.cloudfront.net/54298564/original_fd2b63295e5898fdb1b1d39e8f77c47d.png?1797214295?bc=0",
+            "https://d2w9rnfcy7mm78.cloudfront.net/54298559/original_2dfde27d225b16f60ece10854cacc691.png?1797214294?bc=0",
+            "https://d2w9rnfcy7mm78.cloudfront.net/54298562/original_b661f7b8205075d35aaa1d0060a0ae9a.png?1797214293?bc=0",
+            "https://d2w9rnfcy7mm78.cloudfront.net/54298563/original_aa579abcfa9c5d2f3e4a7041daa9206e.png?1797214294?bc=0"
+        ],
+        "link": "https://attachments.are.na/54298558/d706bc41a2b432f4cc4573ae161436dc.pdf",
+        "tags": [ "Sculpture", "Video" ],
         "category": "CV"
     },
     {
@@ -226,7 +241,7 @@
         "link": "https://otherseas.bandcamp.com/track/folded-mirrors",
         "tags": [ "Sound", "Performance" ],
         "category": "Music",
-        "description": "A recording of an otherseas1 live performance at Folded Mirrors, 2024."
+        "description": "A recording of an otherseas1 live performance at Folded Mirrors in 2024."
     },
     {
         "title": "Paper",
